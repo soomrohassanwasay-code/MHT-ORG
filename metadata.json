@@ -1,0 +1,7 @@
+{
+  "name": "Mustafa Hanif Trust",
+  "description": "A professional non-profit organization website dedicated to welfare programs including healthcare, water projects, and education.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
